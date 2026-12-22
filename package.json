@@ -1,0 +1,30 @@
+{
+  "name": "@deepseek-ai/dsh-prompt-custom",
+  "version": "0.21.6",
+  "description": "Prompt-only fork: preset system-prompt injection (append/replace) with a preset prompt card list for DeepSeek Harness. Skill/knowledge/report/campaign modules removed.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    },
+    "client": {
+      "entry": "client",
+      "platform": "web"
+    }
+  },
+  "files": [
+    "LICENSE",
+    "cordis.patch.yml",
+    "lib"
+  ]
+}
